@@ -6,3 +6,5 @@ The broad overview of the challenge:
 * predict carious protein structures in cellular images
 * multiple proteins can be present in one image (multilabel classification)
 * 27 different cell types of highly different morphology
+
+Go onto the link click on the data to be able to create some code that can achieve these goals
